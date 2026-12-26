@@ -1,0 +1,24 @@
+# ---- secrets (never commit these) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ---- personal data exported from the app ----
+lumen-planner-backup-*.json
+*.backup.json
+
+# ---- tools, editors, operating system ----
+node_modules/
+.opencode/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# ---- local copies ----
+*-old.html
+original/
